@@ -1,1 +1,1 @@
-(C) Ankit Kumar & Anand Purohit @ 2016
+&copy; Ankit Kumar & Anand Purohit @ 2016
