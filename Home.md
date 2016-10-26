@@ -5,7 +5,7 @@ This project is about a twitter bot confined to the video games domain. The bot 
 
 # Tools
  - [PyTracery](https://github.com/aparrish/pytracery)
- - Deap(https://github.com/DEAP/deap)
+ - [Deap](https://github.com/DEAP/deap)
 
 # Language
  - Python
