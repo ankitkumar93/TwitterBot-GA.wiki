@@ -33,4 +33,4 @@ class Demo:
         # A custom method for the class
 ```
 
-One python file must only contain one class. There can be classless files, but all functionality must be wrapped in classes, as much as possible.
+One python file must only contain one class. There can be 'classless' files, but all functionality must be wrapped in classes, as much as possible.
