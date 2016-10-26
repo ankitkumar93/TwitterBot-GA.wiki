@@ -3,7 +3,7 @@ The only language we would be using throughout the project is python. We would b
 
 # Installing
 We need python 2.7 and pip.
-For OSX: (You need brew)
+For OSX: (You need Homebrew)
 ```
 brew install python
 python get-pip.py
