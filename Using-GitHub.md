@@ -41,4 +41,4 @@ Below are some guidelines on how to use GitHub for this project. We must try to 
    Revert back to a Previous Commit (HARD Reset - Delete the changelog): git reset --hard <commit_hash>
 ```
 <br>
-Previous Commit can be referenced by HEAD.
+**Note:** Previous Commit can be referenced by HEAD.
