@@ -1,2 +1,1 @@
-Authors: Ankit Kumar & Anand Purohit
-Year: 2016
+&copy Ankit Kumar & Anand Purohit @ 2016
