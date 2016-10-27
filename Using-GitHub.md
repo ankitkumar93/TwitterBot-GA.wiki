@@ -37,6 +37,10 @@ Below are some guidelines on how to use GitHub for this project. We must try to 
    Add Current Dir to Commit: git add .
    Add a File to Commit: git add <filename>
    Generate a Commit: git commit -m <message>
+```
+   
+**Note: Please do not use the below commands unless its absolutely neccessary**
+````
    Revert back to a Previous Commit (Don't delete the changelog): git revert <commit_hash>
    Revert back to a Previous Commit (HARD Reset - Delete the changelog): git reset --hard <commit_hash>
 ```
